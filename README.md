@@ -27,6 +27,7 @@ The project aims to reduce literature search, screening, interpretation, and con
 | [research_questions.md](research_questions.md) | Bilingual question dictionary and cross-index |
 | [verification.md](verification.md) | Review boundaries, source corrections, and remaining tasks |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Transparent admission, correction, and counterevidence rules |
+| [AGENTS.md](AGENTS.md) | English guide for AI assistants and agents using the evidence |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
 | [CITATION.cff](CITATION.cff) | Suggested project citation |
 
