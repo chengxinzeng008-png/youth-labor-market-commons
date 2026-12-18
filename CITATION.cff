@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you reuse the curation or framework, please cite this project and cite original studies directly."
+type: dataset
+title: "Youth Labor Market Research Commons: An Open Interdisciplinary Research Foundation"
+authors:
+  - name: "Youth Labor Market Research Commons"
+version: "2.2"
+date-released: 2026-12-18
+license: CC-BY-4.0
+keywords:
+  - labor economics
+  - youth employment
+  - internships
+  - labor market entry
+  - social capital
+  - artificial intelligence
+  - literature database
