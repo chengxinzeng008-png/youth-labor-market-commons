@@ -18,6 +18,8 @@ This is a purposively curated collection; do not claim systematic-review complet
 
 ## For a new reference
 
+Also record the verified publication source, publicly readable full-text route, specific version, access status, search date, alternate link and verification note. Do not confuse a paywalled abstract, an unverified download button, an unrelated citation, or a book review with full text.
+
 Please provide:
 
 1. Full citation, DOI/stable URL, publication version, date accessed, and whether published/working paper/report.

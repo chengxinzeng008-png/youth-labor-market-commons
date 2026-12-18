@@ -31,3 +31,31 @@ The question dictionary for P01–P20 is an editorial reconstruction from the or
 6. Seek evidence of contrary mechanisms and null results; no claims of exhaustive review or causal consensus.
 
 Use [CONTRIBUTING.md](CONTRIBUTING.md) for correction submissions. Do not silently overwrite disputed findings.
+
+## V2.3 full-text discovery audit — 2026-12-18
+
+Each of 98 IDs was queried by exact title plus PDF/working paper terms. Ambiguous results were queried again by authors, exact publisher, official repository or institution. For author-list pages the actual PDF links for R31/R32 were opened. Publisher and university records established key bibliographic corrections. The final CSV uses only observed URLs and distinguishes an indexed PDF/HTML body from a repository listing, public web article, partial coverage, conditional access, and no reliable public full-text location. It does not claim that all files were actually downloaded or opened anonymously, that public copies have an open reuse license, or that the studies' results/appendices have been verified.
+
+| Access class | Count |
+|---|---:|
+| Indexed PDF/file routes | 78 |
+| Indexed full-text HTML | 2 |
+| Institutional download listing | 5 |
+| Institutional public webpage | 6 |
+| Partial coverage | 3 |
+| Conditional access unverified | 1 |
+| No reliable public full text located | 3 |
+
+### Specific version and source corrections
+
+- R07: publisher/working paper records confirm all four authors.
+- R26: use title-based NACE article URL.
+- R56: original-edition JSTOR book record; the original SEP guide remains a secondary reading, not Rawls's book.
+- R57: the publisher lists the Handbook chapter as 2015, vol. 2, pp. 217–300, DOI 10.1016/B978-0-444-59428-0.00005-9; cite that rather than the 2016 JEL article.
+- R90: published QJE article is Open Access (CC BY-NC), reports 15%; NBER Nov 2023 revision at WP31161 reports 14%. Never merge the estimates.
+- R91: match the original archive's August 2026 revision via Stanford DEL PDF; earlier versions have different estimates.
+- R92: replace ResearchGate as main source with SSRN 5425555 June 2026 variant. SSRN main record was revised 2 Dec 2026. The download gate and precise latest version's estimates have not been independently tested; retain the previously associated June revision without substituting the newer result.
+- R95: publisher confirmed Journal of Political Economy, 133(12), 3762–3800 (Dec 2025), DOI 10.1086/737233; the article is CC BY-NC. Original arXiv entry now a supplemental source.
+- R02: official first-edition chapter directory and examples located; chapter completeness not verified. R58/R59 contain grouped sources; only the specified component has a public text route. R51/R56 full books and R35 article are unresolved.
+
+A future link-check release should independently test anonymous downloads and confirm exact versions/rights; it should not interpret an inaccessible site as proof that no public version exists. Formal-citation fields include verified publication/index records or inherited primary source URLs; they are not a certification of every DOI/metadata value.

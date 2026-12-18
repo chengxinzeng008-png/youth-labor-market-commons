@@ -1,7 +1,7 @@
 # Youth Labor Market Research Commons
 # 青年职业准入与就业市场 · 开放研究底座
 
-**Initial public release · v2.2 · 2026-12-18** | [中文说明](#中文说明) | [Research framework (中文)](research_framework.md)
+**Initial public release · v2.3 · 2026-12-18** | [中文说明](#中文说明) | [Research framework (中文)](research_framework.md)
 
 > This project is not designed to defend a predetermined conclusion, but to reduce the cost of reaching an independently informed one.
 
@@ -13,13 +13,14 @@ The project aims to reduce literature search, screening, interpretation, and con
 
 ### What's inside
 
-- **98 references** with stable IDs R01–R98, 15 structured fields and corresponding BibTeX records.
+- **98 references** with stable IDs R01–R98, 22 structured fields (including seven access-audit fields) and corresponding BibTeX records.
 - **21 research-question tags** (P01–P21) and eight open research directions.
 - **28 records labeled randomized or quasi-experimental** in the index; this is a design-screening count, not an independent appraisal of identification quality.
 - Competing mechanisms are explicitly represented: 49 records tagged as supporting market failure/lock-in, 27 as counterevidence/conditional effectiveness, and 22 as neutral or dual-sided. These tags are editorial judgments, not a vote count or a quantitative synthesis.
 
 | File | Use |
 |---|---|
+| [FULL_TEXT.md](FULL_TEXT.md) | Clickable full-text access index, including version and access status |
 | [literature.csv](literature.csv) | Filterable literature register (Chinese descriptions; original titles and source links) |
 | [references.bib](references.bib) | Portable citation keys for Zotero, LaTeX and other reference managers |
 | [research_framework.md](research_framework.md) | Conceptual framework, competing mechanisms and open problems (Chinese) |
@@ -28,6 +29,10 @@ The project aims to reduce literature search, screening, interpretation, and con
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Transparent admission, correction, and counterevidence rules |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
 | [CITATION.cff](CITATION.cff) | Suggested project citation |
+
+### Full-text access audit
+
+All 98 records were individually searched. 91 have an indexed public-text route (including six institutional web articles/guidance pages); three have partial coverage, one has conditional/unverified download access and three have no reliable public full-text route located. Search-index visibility or an institutional download listing is not the same as a verified anonymous download, open license, or a full-text methodological review. Use [FULL_TEXT.md](FULL_TEXT.md) for direct access and the CSV for version/verification details.
 
 ### Start here
 
@@ -46,6 +51,10 @@ The research framework begins from a stated market-failure lens. It does not ass
 
 从第一份实习与第一份工作出发，研究涉及劳动力市场准入、训练、信号竞争、招聘前移、流动性约束、关系推荐、跨代流动、政策反馈与生成式 AI 的冲击。文献台账中的结果与局限属于整理性描述，机制立场和问题标签属于可挑战的编辑判断。
 
+### 全文阅读
+
+[直接打开98条文献阅读索引](FULL_TEXT.md)。本次逐条检索发现91条具有明确的公开正文入口（包括6条机构网页），3条只确认部分覆盖、1条下载权限待确认、3条未找到可靠公开全文。已注明正式发表版、作者稿、工作论文、报告及网页的区别。不是逐份匿名下载测试，也不将公共可读等同开放许可。
+
 ### 快速使用
 
 - 按 P01–P21 筛选关联问题，再按制度/样本域、识别设计及机制立场交叉筛选。
@@ -58,7 +67,7 @@ The research framework begins from a stated market-failure lens. It does not ass
 
 ## Citation & license | 引用与许可
 
-Suggested citation: *Youth Labor Market Research Commons: An Open Interdisciplinary Research Foundation*, v2.2, 18 December 2026. Cite the specific commit or release used, and add the repository URL.
+Suggested citation: *Youth Labor Market Research Commons: An Open Interdisciplinary Research Foundation*, v2.3, 18 December 2026. Cite the specific commit or release used, and add the repository URL.
 
 Original project text, original annotations, and the maintainers' rights in the compilation/database are licensed under [CC BY 4.0](LICENSE). Third-party papers, publishers' content, and materials whose rights belong to others are not relicensed. The repository distributes bibliographic metadata, original notes and public source links, not copies of restricted articles. Cite original authors and publishers where appropriate.
 
