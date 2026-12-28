@@ -23,7 +23,7 @@ The question dictionary for P01–P20 is an editorial reconstruction from the or
 
 ## Review priorities
 
-1. Check all DOI/source links, primary versus secondary links, and publication dates; replace secondary landing pages only with verified primary sources. R56 and R92 deserve particular attention; verify the latter's exact current working-paper version.
+1. Check all DOI/source links, primary versus secondary links, and publication dates; replace secondary landing pages only with verified primary sources. R56 deserves particular attention; R92's December working-paper version has been verified, but its quantitative claims need a separate full-text review before updating the June-version summary.
 2. Complete all author names and publication metadata (including R07 shorthand), identify duplicated underlying datasets and paper versions.
 3. Read all direct P01/P03/P05/P10/P21 sources in full, capturing outcome units, samples, comparison groups, assumptions, precision and table/page locations.
 4. Reappraise the design classifications (including the 28 randomized/quasi-experimental tags) and stance labels with independent review. Do not use counts to summarize net effect.
@@ -32,18 +32,20 @@ The question dictionary for P01–P20 is an editorial reconstruction from the or
 
 Use [CONTRIBUTING.md](CONTRIBUTING.md) for correction submissions. Do not silently overwrite disputed findings.
 
-## V2.3 full-text discovery audit — 2026-12-18
+## V2.3 full-text discovery audit — 2026-12-18; R92 follow-up — 2026-12-26
 
 Each of 98 IDs was queried by exact title plus PDF/working paper terms. Ambiguous results were queried again by authors, exact publisher, official repository or institution. For author-list pages the actual PDF links for R31/R32 were opened. Publisher and university records established key bibliographic corrections. The final CSV uses only observed URLs and distinguishes an indexed PDF/HTML body from a repository listing, public web article, partial coverage, conditional access, and no reliable public full-text location. It does not claim that all files were actually downloaded or opened anonymously, that public copies have an open reuse license, or that the studies' results/appendices have been verified.
 
+The original audit found 91 public-text routes. The 26 December follow-up moves R92 from conditional access to the indexed PDF/file class after opening the author-linked PDF. The table reflects the updated inventory.
+
 | Access class | Count |
 |---|---:|
-| Indexed PDF/file routes | 78 |
+| Indexed PDF/file routes | 79 |
 | Indexed full-text HTML | 2 |
 | Institutional download listing | 5 |
 | Institutional public webpage | 6 |
 | Partial coverage | 3 |
-| Conditional access unverified | 1 |
+| Conditional access unverified | 0 |
 | No reliable public full text located | 3 |
 
 ### Specific version and source corrections
@@ -54,7 +56,7 @@ Each of 98 IDs was queried by exact title plus PDF/working paper terms. Ambiguou
 - R57: the publisher lists the Handbook chapter as 2015, vol. 2, pp. 217–300, DOI 10.1016/B978-0-444-59428-0.00005-9; cite that rather than the 2016 JEL article.
 - R90: published QJE article is Open Access (CC BY-NC), reports 15%; NBER Nov 2023 revision at WP31161 reports 14%. Never merge the estimates.
 - R91: match the original archive's August 2026 revision via Stanford DEL PDF; earlier versions have different estimates.
-- R92: replace ResearchGate as main source with SSRN 5425555 June 2026 variant. SSRN main record was revised 2 Dec 2026. The download gate and precise latest version's estimates have not been independently tested; retain the previously associated June revision without substituting the newer result.
+- R92: replace ResearchGate as main source with SSRN 5425555 June 2026 variant. SSRN main record was revised 2 Dec 2026. The SSRN download gate has not been independently tested. On 26 December 2026, the [author research page](https://sites.google.com/view/mahdi-hosseini/research) provided a [141-page working-paper PDF](https://raw.githack.com/s-mahdihosseini/Website/77faf821d74423caea130e0748769bda0e3087e9/GenAI_Senbias_12_1_2026.pdf) whose cover identifies the 1 December 2026 version and SSRN 5425555; the author page lists a revise-and-resubmit at Journal of Labor Economics. PDF access and version are verified, not open reuse rights or the identification strategy. The December draft's sample and estimates differ from the June draft; retain the June-version methodology and results in the CSV until a separate version-specific review.
 - R95: publisher confirmed Journal of Political Economy, 133(12), 3762–3800 (Dec 2025), DOI 10.1086/737233; the article is CC BY-NC. Original arXiv entry now a supplemental source.
 - R02: official first-edition chapter directory and examples located; chapter completeness not verified. R58/R59 contain grouped sources; only the specified component has a public text route. R51/R56 full books and R35 article are unresolved.
 

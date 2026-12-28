@@ -33,7 +33,7 @@ The project aims to reduce literature search, screening, interpretation, and con
 
 ### Full-text access audit
 
-All 98 records were individually searched. 91 have an indexed public-text route (including six institutional web articles/guidance pages); three have partial coverage, one has conditional/unverified download access and three have no reliable public full-text route located. Search-index visibility or an institutional download listing is not the same as a verified anonymous download, open license, or a full-text methodological review. Use [FULL_TEXT.md](FULL_TEXT.md) for direct access and the CSV for version/verification details.
+All 98 records were individually searched. 92 have an indexed public-text route (including six institutional web articles/guidance pages); three have partial coverage, none are classified as conditional/unverified access and three have no reliable public full-text route located. On 26 December 2026, R92 was updated with an opened, author-linked December working-paper PDF; its June-version research summaries remain unchanged. Search-index visibility or an institutional download listing is not the same as a verified anonymous download, open license, or a full-text methodological review. Use [FULL_TEXT.md](FULL_TEXT.md) for direct access and the CSV for version/verification details.
 
 ### Start here
 
@@ -54,7 +54,7 @@ The research framework begins from a stated market-failure lens. It does not ass
 
 ### 全文阅读
 
-[直接打开98条文献阅读索引](FULL_TEXT.md)。本次逐条检索发现91条具有明确的公开正文入口（包括6条机构网页），3条只确认部分覆盖、1条下载权限待确认、3条未找到可靠公开全文。已注明正式发表版、作者稿、工作论文、报告及网页的区别。不是逐份匿名下载测试，也不将公共可读等同开放许可。
+[直接打开98条文献阅读索引](FULL_TEXT.md)。逐条检索及2026-12-26补核后，92条具有明确的公开正文入口（包括6条机构网页），3条只确认部分覆盖、0条归为下载权限待确认、3条未找到可靠公开全文。R92 已打开作者12月工作稿，台账6月版的研究结论保留不变。已注明正式发表版、作者稿、工作论文、报告及网页的区别。不是逐份匿名下载测试，也不将公共可读等同开放许可。
 
 ### 快速使用
 

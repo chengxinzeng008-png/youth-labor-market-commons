@@ -1,17 +1,17 @@
 # 全文阅读入口 | Full-text access index
 
-**V2.3 · 2026-12-18** — 查询覆盖全部98个原编号；不新增文献，不复制论文PDF。以下“公开”表示本轮搜索索引可读取正文或来源页列出全文文件，不代表已在无登录、各地区网络中实际下载全部98份文件，也不是对第三方授权许可的认证。请使用原文来源的条款，发表时优先引用正式版本。
+**V2.3 · 2026-12-18；R92 访问补核 · 2026-12-26** — 查询覆盖全部98个原编号；不新增文献，不复制论文PDF。以下“公开”表示本轮搜索索引可读取正文或来源页列出全文文件，不代表已在无登录、各地区网络中实际下载全部98份文件，也不是对第三方授权许可的认证。请使用原文来源的条款，发表时优先引用正式版本。
 
-**91/98** 个编号定位到公开论文/报告PDF、全文HTML、机构下载页或网页原文（其中 6 条为机构网页）；另有 3 条部分覆盖、1 条下载待确认、3 条未找到可靠开放全文。
+**92/98** 个编号定位到公开论文/报告PDF、全文HTML、机构下载页或网页原文（其中 6 条为机构网页）；另有 3 条部分覆盖、0 条下载待确认、3 条未找到可靠开放全文。R92 已实际打开作者链接的 2026-12-01 工作稿；其余结果保持原核验口径。
 
 | 状态 | 数量 | 含义 |
 |---|---:|---|
-| 公开PDF已索引 / Public PDF indexed | 78 | 搜索可提取PDF内容/有实际PDF入口，未逐个下载验证 |
+| 公开PDF已索引 / Public PDF indexed | 79 | 搜索可提取PDF内容/有实际PDF入口，未逐个下载验证 |
 | 公开全文HTML已索引 / Public full-text HTML indexed | 2 | 搜索已索引正式或归档的全文HTML |
 | 机构页列有全文下载 / Repository full-text listed | 5 | 权威机构页列出全文文件或下载按钮 |
 | 公开网页原文 / Public institutional web text | 6 | 公开网页本身即所引材料（非论文） |
 | 部分覆盖 / Partial coverage | 3 | 图书章节或聚合编号只确认部分材料 |
-| 全文入口待访问确认 / Conditional access unverified | 1 | SSRN版本入口已定位；匿名下载未确定 |
+| 全文入口待访问确认 / Conditional access unverified | 0 | 暂无单独归入此类的编号；R92 已有作者稿全文入口，SSRN 匿名下载仍未核实 |
 | 未定位可靠开放全文 / No reliable public full text located | 3 | 未定位可靠开放全文；不是不存在的证明 |
 
 ## 全部编号 | All records
@@ -109,7 +109,7 @@
 | R89 | Investment Banking: 2028 Summer Internship Overview (For Sophomores) | [公开网页原文](https://ocs.yale.edu/blog/2026/09/28/investment-banking-2027-summer-internship-overview-for-sophomores/) | Yale职业策略办公室公开指引 | [发表/书目](https://ocs.yale.edu/blog/2026/09/28/investment-banking-2027-summer-internship-overview-for-sophomores/) |
 | R90 | Generative AI at Work | [公开全文HTML已索引](https://academic.oup.com/qje/article/140/2/889/7990658) | 2025 QJE正式发表开放获取全文 | [发表/书目](https://doi.org/10.1093/qje/qjae044) |
 | R91 | Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence | [公开PDF已索引](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) | Stanford DEL 2026年8月修订稿 | 未确认单独发表记录 |
-| R92 | Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Résumé and Job Posting Data | [全文入口待访问确认](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555&isVariant=b) | SSRN 工作论文5425555（2026年6月6日版本页面） | 未确认单独发表记录 |
+| R92 | Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Résumé and Job Posting Data | [公开PDF已打开](https://raw.githack.com/s-mahdihosseini/Website/77faf821d74423caea130e0748769bda0e3087e9/GenAI_Senbias_12_1_2026.pdf) | 作者主页链接的工作论文（2026-12-01 版；台账研究结果仍对应 2026-06-06 版） | [SSRN 工作论文书目](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555&isVariant=b)；未确认正式发表 |
 | R93 | The Broken Ladder: AI, Remote Work, and Early-Career Hiring | [机构页列有全文下载](https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12306) | LSE CEP 工作论文（2026年6月） | 未确认单独发表记录 |
 | R94 | Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI | [公开PDF已索引](https://www.nber.org/system/files/working_papers/w33777/w33777.pdf) | NBER 工作论文33777 | 未确认单独发表记录 |
 | R95 | Artificial Intelligence in the Knowledge Economy | [公开PDF已索引](https://www.journals.uchicago.edu/doi/pdf/10.1086/737233?download=true) | JPE正式发表开放获取PDF | [发表/书目](https://doi.org/10.1086/737233) |

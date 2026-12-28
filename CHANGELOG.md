@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26 | R92 full-text access correction (post-v2.3)
+
+- Verified the author-linked 1 December 2026 working-paper PDF for R92 (141 pages); retained the June-version research notes and distinguished the two versions.
+- Updated the index, CSV, citation note, verification log and overview totals: 92/98 public-text routes (79 indexed PDF/file routes, 2 full-text HTML routes, 5 institutional download listings and 6 institutional web texts); three partial, zero conditional-only and three not located. No research results were changed and no third-party PDFs were redistributed.
+
 ## v2.3 — 2026-12-18 | Full-text discovery audit / first public version
 
 - Individually searched all R01–R98; added seven structured access fields and a clickable 98-record full-text index.
